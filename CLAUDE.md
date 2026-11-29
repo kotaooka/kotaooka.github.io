@@ -13,6 +13,10 @@
 ## 消してはいけないファイル
 - `googlede6a9549483e5636.html` は Google Search Console の所有権確認ファイル。消すと所有権が外れる。
 
+## 新しいツールを載せるとき
+- `index.html` の `tools` 配列に 1 件足し（`section`・`fig`・`name`・`desc`・`std`・`open`・`repo`）、`figs` に図を足す。文言は `DESIGN.md` 3.2、図は 5 章。
+- `<meta name="description">` と `og:description` の列挙にツールを足し、`sitemap.xml` に url を足して `lastmod` を更新する。
+
 ## 自動で作るもの
 - `README.md` のツール表は、`index.html` の `tools` 配列から `tools/make_readme.py` が作る（main への push で `.github/workflows/readme.yml` が動く）。表は手で直さず、`index.html` を直す。
 
