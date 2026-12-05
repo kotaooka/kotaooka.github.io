@@ -1,6 +1,6 @@
 # QC Workbench
 
-品質管理の計算ツールと問題集の入口ページ。公開先は https://kotaooka.github.io/ 。
+品質管理の計算ツールと問題集の入口ページ。公開先は https://kotaooka.github.io/qc-workbench/ 。
 
 <!-- このツール表は tools/make_readme.py が index.html から作る。手で直さない -->
 <!-- tools:start -->
@@ -43,7 +43,7 @@ LICENSE                        MIT ライセンス
 1. **このリポジトリの `index.html`**：`tools` 配列に1項目を足す（`section`・`fig`・`name`・`desc`・`std`・`open`・`repo`、Android 版があれば `android`）。`fig` は行の左に描く図の名前で、`figs` に同じ名前の関数（viewBox 132×88 の SVG を返す。色は `currentColor`）を足す。グループを増やすときは `groups` にも足す。
 2. **このリポジトリの `sitemap.xml`**：`<url>` を1つ足し、`lastmod` を公開日にする。
 3. **ツール側の OGP**：`<head>` に description、canonical、`og:*`（`og:site_name` は `QC Workbench`）、`twitter:card` を入れ、1200×630 の `og.png` をツールの公開フォルダに置く。`og:image` は絶対 URL で書く。
-4. **ツール側の戻るリンク**：画面上部の見出しの前に `https://kotaooka.github.io/` へのリンク（表示は「QC Workbench ›」）を置く。
+4. **ツール側の戻るリンク**：画面上部の見出しの前に `https://kotaooka.github.io/qc-workbench/` へのリンク（表示は「QC Workbench ›」）を置く。
 
 ツール側のリポジトリには `LICENSE` を置く（MIT。GPL 系のライブラリを組み込むときはそのライセンスに合わせる。例：AGPL のライブラリを使うなら AGPL-3.0）。
 

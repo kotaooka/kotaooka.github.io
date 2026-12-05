@@ -1,11 +1,11 @@
 ---
 name: qc-workbench-new-tool
-description: QC Workbench（kotaooka.github.io）に載せる Web ツールを作る・直すときに使う。進め方は app-dev-workflow に従い、見た目と言葉づかいは QC Workbench の DESIGN.md にそろえ、作ったツールはポータルに載せる。
+description: QC Workbench（kotaooka.github.io/qc-workbench）に載せる Web ツールを作る・直すときに使う。進め方は app-dev-workflow に従い、見た目と言葉づかいは QC Workbench の DESIGN.md にそろえ、作ったツールはポータルに載せる。
 ---
 
 # QC Workbench のツール
 
-進め方は app-dev-workflow に従う。見た目と言葉づかいは、kotaooka/kotaooka.github.io の `DESIGN.md` が決めている部分をそのまま使い、app-dev-workflow の決まりより優先する。値はこのファイルに写さず、作業のたびに DESIGN.md を読む（DESIGN.md が直されても食い違わないように）。
+進め方は app-dev-workflow に従う。見た目と言葉づかいは、kotaooka/qc-workbench の `DESIGN.md` が決めている部分をそのまま使い、app-dev-workflow の決まりより優先する。値はこのファイルに写さず、作業のたびに DESIGN.md を読む（DESIGN.md が直されても食い違わないように）。
 
 ## DESIGN.md で決まっていること（選び直さない）
 
@@ -24,4 +24,4 @@ description: QC Workbench（kotaooka.github.io）に載せる Web ツールを�
 
 ## ツールを公開したら
 
-新しいツールは、公開したら QC Workbench のポータルに載せる。手順は kotaooka.github.io の `CLAUDE.md` の「新しいツールを載せるとき」（`index.html` の `tools` と図、description、`sitemap.xml`）。ポータルの文言は DESIGN.md 3.2、図は 5 章。ツールとは別のリポジトリなので、作業用ブランチと PR も別に作り、リリース前の確認でユーザーの OK をもらってからマージする。
+新しいツールは、公開したら QC Workbench のポータルに載せる。手順は qc-workbench の `CLAUDE.md` の「新しいツールを載せるとき」（`index.html` の `tools` と図、description、`sitemap.xml`）。ポータルの文言は DESIGN.md 3.2、図は 5 章。ツールとは別のリポジトリなので、作業用ブランチと PR も別に作り、リリース前の確認でユーザーの OK をもらってからマージする。

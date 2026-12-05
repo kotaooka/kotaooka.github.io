@@ -2,7 +2,7 @@
 <!-- 検索エンジン向けのページ一覧。ツールを増やしたら url を追加し、lastmod を更新日に合わせる -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://kotaooka.github.io/</loc>
+    <loc>https://kotaooka.github.io/qc-workbench/</loc>
     <lastmod>2026-11-16</lastmod>
   </url>
   <url>

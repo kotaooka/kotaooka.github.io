@@ -44,7 +44,7 @@ def main():
     left = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(left)
     soft = (222, 232, 244)
-    d.text((0, 0), "kotaooka.github.io", font=font("Regular", 26), fill=soft)
+    d.text((0, 0), "kotaooka.github.io/qc-workbench", font=font("Regular", 26), fill=soft)
     d.text((-2 * K, 50 * K), "QC Workbench", font=font("Bold", 74), fill=(255, 255, 255))
     for i, line in enumerate(SUBTITLE):
         d.text((0, (154 + i * 46) * K), line, font=font("Regular", 28), fill=soft)
