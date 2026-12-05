@@ -1,7 +1,3 @@
-# README.md のツール表を index.html の groups・tools 配列から作り直す
-#   python tools/make_readme.py          README.md を書き換える
-#   python tools/make_readme.py --check  ずれていれば終了コード 1（書き換えない）
-# 表は README.md の <!-- tools:start --> と <!-- tools:end --> の間に入る。手で直さないこと
 import re, sys
 from pathlib import Path
 
@@ -61,7 +57,6 @@ def load():
 
 def table(groups, tools):
     rows = ['| 区分 | ツール | 公開ページ | リポジトリ |', '|---|---|---|---|']
-    # 区分は groups の並び順、区分の中は tools 配列の並び順
     for key, title in groups.items():
         for t in (t for t in tools if t['section'] == key):
             repo = t['repo'].rstrip('/').rsplit('/', 1)[-1]

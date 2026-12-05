@@ -23,8 +23,7 @@
 <!-- ファビコン（外部ファイル不要のインラインSVG） -->
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231d5c96'/%3E%3Cpath d='M6 22c4 0 5-12 10-12s6 12 10 12' fill='none' stroke='%23fff' stroke-width='2.5' stroke-linecap='round'/%3E%3C/svg%3E">
 <script>
-  // 保存したテーマ（auto / light / dark）を描画前に当てる
-  try { const t = localStorage.getItem("qc-workbench-theme"); if (t === "light" || t === "dark") document.documentElement.dataset.theme = t; } catch (e) { /* 保存できない環境 */ }
+  try { const t = localStorage.getItem("qc-workbench-theme"); if (t === "light" || t === "dark") document.documentElement.dataset.theme = t; } catch (e) { }
 </script>
 <!-- 字体は計算ツールと同じ BIZ UDPゴシック（本文）と IBM Plex Mono（規格番号） -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -228,13 +227,6 @@
 </div>
 
 <script>
-// ===== ツール一覧（追加・修正はこの配列だけ編集する） =====
-// section : 表示するグループ（groups のキー）
-// fig     : 行の左に描く図（figs のキー）
-// open    : ツール本体のURL
-// repo    : GitHubリポジトリのURL
-// android : Android版の配布ページ（無ければ省略）
-// std     : 準拠規格・主な手法（短く）
 const groups = {
   stat:  { title: "データ解析（統計）" },
   eng:   { title: "工学計算（寸法・機構・色）" },
@@ -358,13 +350,11 @@ const tools = [
   }
 ];
 
-// ===== 行の左に描く図（viewBox 132×88、色は currentColor） =====
 const W = 132, H = 88;
 const normal = (x, m, s) => Math.exp(-(((x - m) / s) ** 2) / 2);
 const path = pts => "M" + pts.map(p => p[0].toFixed(1) + " " + p[1].toFixed(1)).join("L");
 
 const figs = {
-  // 工程能力：ヒストグラムと分布曲線、規格線
   cap() {
     const base = 78, m = 66, s = 15, amp = 58;
     let bars = "";
@@ -379,11 +369,9 @@ const figs = {
       <line x1="22" y1="10" x2="22" y2="${base}" stroke="currentColor" stroke-dasharray="3 3" stroke-opacity=".7"/>
       <line x1="112" y1="10" x2="112" y2="${base}" stroke="currentColor" stroke-dasharray="3 3" stroke-opacity=".7"/>`;
   },
-  // 測定システム解析：%GRR の目盛り（合格・条件付き・不合格の区間）と針
   gauge() {
     const cx = 66, cy = 70, R = 52;
     const pt = (deg, r) => [cx + r * Math.cos(deg * Math.PI / 180), cy - r * Math.sin(deg * Math.PI / 180)];
-    // 180°（左端）〜 0°（右端）を %GRR 0〜50% に対応させる
     const ang = v => 180 - v / 50 * 180;
     const arc = (v0, v1, r) => { const a = pt(ang(v0), r), b = pt(ang(v1), r); return `M${a[0].toFixed(1)} ${a[1].toFixed(1)}A${r} ${r} 0 0 1 ${b[0].toFixed(1)} ${b[1].toFixed(1)}`; };
     let ticks = "";
@@ -397,7 +385,6 @@ const figs = {
       <circle cx="${cx}" cy="${cy}" r="4.5" fill="var(--panel)" stroke="currentColor" stroke-width="1.8"/>
       <line x1="8" y1="${cy + 8}" x2="124" y2="${cy + 8}" stroke="currentColor" stroke-opacity=".4"/>`;
   },
-  // 2値データ：0 と 1 に並ぶ観測点と、確率の S 字曲線
   logit() {
     const x0 = 10, x1 = 122, top = 14, bot = 74;
     const curve = [];
@@ -409,7 +396,6 @@ const figs = {
       ${lo.map(x => `<circle cx="${x}" cy="${bot + 7}" r="2.8" fill="var(--panel)" stroke="currentColor" stroke-width="1.4"/>`).join("")}
       ${hi.map(x => `<circle cx="${x}" cy="${top - 7}" r="2.8" fill="var(--fig-weak)" stroke="currentColor" stroke-width="1.4"/>`).join("")}`;
   },
-  // 実験計画法：要因効果図（3 因子 × 3 水準、良い水準を強調。右端はプールした因子）
   doe() {
     const panels = [[54, 42, 34], [66, 40, 16], [42, 46, 40]], pw = 38, x0 = 9, top = 8, bot = 76;
     let s = `<line x1="${x0}" y1="44" x2="${x0 + pw * 3}" y2="44" stroke="currentColor" stroke-dasharray="3 3" stroke-opacity=".5"/>`;
@@ -422,7 +408,6 @@ const figs = {
     });
     return s + `<line x1="${x0}" y1="${bot + 4}" x2="${x0 + pw * 3}" y2="${bot + 4}" stroke="currentColor" stroke-opacity=".4"/>`;
   },
-  // 抜取検査：2つの方式の OC 曲線
   oc() {
     const x0 = 12, y0 = 80, w = 112, h = 68, pmax = 0.12;
     const comb = (n, k) => { let r = 1; for (let i = 1; i <= k; i++) r = r * (n - k + i) / i; return r; };
@@ -432,7 +417,6 @@ const figs = {
       <path d="${line(50, 1)}" fill="none" stroke="currentColor" stroke-width="1.5" stroke-opacity=".5"/>
       <path d="${line(125, 3)}" fill="none" stroke="currentColor" stroke-width="2"/>`;
   },
-  // 公差積み上げ：部品 A・B・C とハウジング D、すき間
   stack() {
     const r = (x, y, w, s, fill) => `<rect x="${x}" y="${y}" width="${w}" height="24" rx="3" fill="${fill}" stroke="currentColor" stroke-width="1.5"/>
       <text x="${x + w / 2}" y="${y + 16.5}" text-anchor="middle" font-size="11" font-family="var(--f-num)" fill="currentColor">${s}</text>`;
@@ -440,7 +424,6 @@ const figs = {
       `<rect x="107" y="18" width="17" height="24" fill="var(--fig-weak)" stroke="currentColor" stroke-width="1.5" stroke-dasharray="3 2"/>` +
       r(8, 50, 116, "D", "var(--fig-weak)");
   },
-  // 色差：a*b* 平面の許容範囲と、ターゲット → 承認塗板 → 製品 の矢印
   lab() {
     const t = [40, 62], p = [66, 42], x = [92, 22], r = 4.5;
     const seg = (a, b, w, dash) => {
@@ -455,7 +438,6 @@ const figs = {
       ${seg(t, p, 2)}${seg(p, x, 2)}
       ${[t, p, x].map(q => `<circle cx="${q[0]}" cy="${q[1]}" r="${r}" fill="var(--panel)" stroke="currentColor" stroke-width="1.8"/>`).join("")}`;
   },
-  // QC2級：管理図（中心線・管理限界と打点）
   chart() {
     const ys = [44, 36, 50, 41, 30, 47, 55, 39, 45, 33, 48, 42];
     const pts = ys.map((y, i) => [12 + i * 10, y]);
@@ -465,7 +447,6 @@ const figs = {
       <path d="${path(pts)}" fill="none" stroke="currentColor" stroke-width="1.5"/>
       ${pts.map(p => `<circle cx="${p[0]}" cy="${p[1]}" r="2.6" fill="var(--panel)" stroke="currentColor" stroke-width="1.5"/>`).join("")}`;
   },
-  // トグルクランプ：台座・押えアーム・ハンドル・リンクと、ワークを押す矢印
   clamp() {
     const A = [58, 62], B = [50, 44], C = [38, 54], D = [24, 66], S = [104, 62], Hd = [54, 8];
     const pv = p => `<circle cx="${p[0]}" cy="${p[1]}" r="3" fill="var(--panel)" stroke="currentColor" stroke-width="1.5"/>`;
@@ -477,7 +458,6 @@ const figs = {
       <path d="M104 30V48" stroke="currentColor" stroke-width="2"/><path d="M99 46L104 55L109 46Z" fill="currentColor"/>
       ${[A, B, C, D].map(pv).join("")}`;
   },
-  // 締付けトルク：板 2 枚をボルトとナットで締めた断面と、ナットを回す向きの矢印
   torque() {
     let th = "";
     for (let x = 90; x < 118; x += 5) th += `<path d="M${x} 36L${x + 2.5} 32L${x + 5} 36M${x} 52L${x + 2.5} 56L${x + 5} 52" fill="none" stroke="currentColor" stroke-width="1"/>`;
@@ -489,7 +469,6 @@ const figs = {
       <path d="M66 14Q79 2 92 14" fill="none" stroke="currentColor" stroke-width="2"/><path d="M95 9L94 18L86 14Z" fill="currentColor"/>
 `;
   },
-  // はめあい・ねじ：ボルトにねじ込んだ六角ナット（横から見た形）と、ねじ山
   thread() {
     let teeth = "";
     for (let x = 34; x < 120; x += 7) teeth += `L${x + 3.5} 30L${x + 7} 35`;
@@ -501,7 +480,6 @@ const figs = {
       <path d="M74 14V74M84 14V74" stroke="currentColor" stroke-width="1.2" stroke-opacity=".7"/>
       <path d="M26 44H126" stroke="currentColor" stroke-dasharray="6 2 1.5 2" stroke-opacity=".6"/>`;
   },
-  // 普通公差：寸法補助線と寸法線、± の値
   gentol() {
     const y = 58, a = 6;
     return `<rect x="16" y="40" width="10" height="34" fill="var(--fig-weak)"/><rect x="106" y="40" width="10" height="34" fill="var(--fig-weak)"/>
@@ -511,7 +489,6 @@ const figs = {
       <rect x="40" y="12" width="52" height="22" rx="3" fill="var(--panel)" stroke="currentColor" stroke-width="1.5"/>
       <text x="66" y="27.5" text-anchor="middle" font-size="12" font-family="var(--f-num)" fill="currentColor">±0.2</text>`;
   },
-  // 三角形：方眼の上の三角形と角の弧
   tri() {
     const A = [58, 14], B = [26, 74], C = [106, 74];
     const r = 14, a1 = Math.atan2(A[1] - B[1], A[0] - B[0]);
@@ -520,14 +497,13 @@ const figs = {
       <path d="${arc}" fill="none" stroke="currentColor" stroke-width="1.5"/>
       ${[A, B, C].map(p => `<circle cx="${p[0]}" cy="${p[1]}" r="3.5" fill="var(--panel)" stroke="currentColor" stroke-width="1.5"/>`).join("")}`;
   },
-  // 幾何公差：位置度の公差記入枠（⌖ | ⌀0.1 Ⓜ | A | B）
   fcf() {
     const y = 30, h = 28;
     const cell = [0, 28, 86, 106, 126];
     const x = 3;
     let s = `<rect x="${x}" y="${y}" width="${cell[4]}" height="${h}" fill="var(--panel)" stroke="currentColor" stroke-width="1.5"/>`;
     for (const c of cell.slice(1, 4)) s += `<line x1="${x + c}" y1="${y}" x2="${x + c}" y2="${y + h}" stroke="currentColor" stroke-width="1.5"/>`;
-    const cx = x + 14, cy = y + h / 2;  // 位置度の記号
+    const cx = x + 14, cy = y + h / 2;
     s += `<circle cx="${cx}" cy="${cy}" r="6" fill="none" stroke="currentColor" stroke-width="1.5"/>
       <path d="M${cx - 10} ${cy}H${cx + 10}M${cx} ${cy - 10}V${cy + 10}" stroke="currentColor" stroke-width="1.5"/>`;
     const t = (tx, str) => `<text x="${x + tx}" y="${y + 18.5}" text-anchor="middle" font-size="12" font-family="var(--f-num)" fill="currentColor">${str}</text>`;
@@ -551,16 +527,13 @@ const figs = {
   };
   btn.addEventListener("click", () => {
     theme = THEMES[(THEMES.indexOf(theme) + 1) % THEMES.length];
-    try { localStorage.setItem(THEME_KEY, theme); } catch (e) { /* 保存できなくても切り替えは効く */ }
+    try { localStorage.setItem(THEME_KEY, theme); } catch (e) { }
     apply(theme);
   });
-  // 別のタブや別のツールで切り替えたら、このページにも反映する
   window.addEventListener("storage", e => { if (e.key === THEME_KEY || e.key === null) { theme = readTheme(); apply(theme); } });
   apply(theme);
 })();
 
-// ===== 描画（ここから下は通常いじらない） =====
-// テキストはすべて textContent で入れる（HTMLとして解釈させない）
 function el(tag, cls, text) {
   const e = document.createElement(tag);
   if (cls) e.className = cls;
@@ -580,7 +553,6 @@ for (const [key, g] of Object.entries(groups)) {
 
   const sec = el("section");
   sec.id = key;
-  // 目次に足す
   const li0 = el("li"); const a0 = link("#" + key, g.title); a0.append(el("span", "n", String(list.length))); li0.append(a0);
   document.getElementById("toc").append(li0);
   const head = el("div", "group-head");
@@ -604,7 +576,6 @@ for (const [key, g] of Object.entries(groups)) {
     body.append(el("p", "desc", t.desc));
     const meta = el("div", "meta");
     if (t.std && t.std.length) {
-      // 規格番号の途中で折り返さないよう、項目ごとに span で包む。日本語を含む項目は本文の字体にする
       const std = el("p", "std");
       for (const v of t.std) std.append(el("span", /[\u3040-\u30ff\u4e00-\u9fff]/.test(v) ? "jp" : "code", v));
       meta.append(std);

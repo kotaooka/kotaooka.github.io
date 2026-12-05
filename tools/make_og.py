@@ -1,12 +1,3 @@
-# SNS 共有用の画像 og.png（1200×630）を作り直す
-#
-# 文字は画像に焼き込む。字体はサイトと同じ BIZ UDPゴシック（DESIGN.md 2）。
-# 実行: python tools/make_og.py [フォントのフォルダ]
-#   Google Fonts 版（BIZUDPGothic-Regular.ttf / -Bold.ttf）と、Windows 付属版（BIZ-UDGothicR.ttc / B.ttc。
-#   1つのファイルに BIZ UDゴシックと BIZ UDPゴシックが入っている）のどちらでも読める。
-#   フォルダを省略すると C:\Windows\Fonts と ~/.fonts を順に探す
-# TOOLS は代表的なツールだけ載せる（全部は載せない。ツールを増やしても直さなくてよい）
-# 余白は左右を MARGIN にそろえ、上下は中身を画像の上下中央に置いてそろえる
 import math, pathlib, sys
 from PIL import Image, ImageDraw, ImageFont
 
@@ -15,21 +6,19 @@ FONT_DIRS = [pathlib.Path(sys.argv[1])] if len(sys.argv) > 1 else [pathlib.Path(
 FONT_FILES = {"Regular": ["BIZUDPGothic-Regular.ttf", "BIZ-UDGothicR.ttc"], "Bold": ["BIZUDPGothic-Bold.ttf", "BIZ-UDGothicB.ttc"]}
 
 SUBTITLE = ["品質管理の計算ツールと、", "QC検定・幾何公差の問題集"]
-# 1行目＝データ解析、2行目＝工学計算、3行目＝問題集（ポータルのグループ順）
 TOOLS = [
     ["測定システム解析", "工程能力解析", "実験計画法"],
     ["公差積み上げ計算", "はめあい・ねじ公差計算機"],
     ["QC2級ドリル", "幾何公差ドリル"],
 ]
-TOP, BOTTOM = (29, 92, 150), (26, 83, 136)  # 計算ツールのアクセント #1d5c96 から少し暗く
-K = 2  # 縮小前の倍率（アンチエイリアス用）
-MARGIN = 72  # 左右の余白（px）
-GAP = 48  # 左の文字と右の図の間の最小の間隔（px）
-FIG_W = 360  # 右の図の幅（px）
+TOP, BOTTOM = (29, 92, 150), (26, 83, 136)
+K = 2
+MARGIN = 72
+GAP = 48
+FIG_W = 360
 
 
 def font(weight, size):
-    # 見つかったファイルの中から、名前が BIZ UDPGothic の字体を選ぶ（.ttc は BIZ UDGothic と同居している）
     for d in FONT_DIRS:
         for name in FONT_FILES[weight]:
             path = d / name
@@ -52,12 +41,10 @@ def main():
     for y in range(H):
         t = y / H
         g.line([(0, y), (W, y)], fill=tuple(round(TOP[i] + (BOTTOM[i] - TOP[i]) * t) for i in range(3)))
-    # 左（文字とチップ）と右（図）をそれぞれ透明の層に描き、実際に色の付いた範囲で位置を決める
     left = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(left)
     soft = (222, 232, 244)
     d.text((0, 0), "kotaooka.github.io", font=font("Regular", 26), fill=soft)
-    # BIZ UDPゴシックは欧文の幅が広いので、図との間隔（GAP）を保てる 74px にする
     d.text((-2 * K, 50 * K), "QC Workbench", font=font("Bold", 74), fill=(255, 255, 255))
     for i, line in enumerate(SUBTITLE):
         d.text((0, (154 + i * 46) * K), line, font=font("Regular", 28), fill=soft)
@@ -72,7 +59,6 @@ def main():
             x += w + 14 * K
         y += 60 * K
 
-    # 右の図：分布曲線と規格線（図の左端を 0 として描く）
     right = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(right)
     x0, x1, base, amp = 0, FIG_W, 360, 250
@@ -89,7 +75,6 @@ def main():
 
     lb, rb = left.getbbox(), right.getbbox()
     M = MARGIN * K
-    # 左：左端を MARGIN に、上下中央に。右：右端を W − MARGIN に、上下中央に
     lx, ly = M - lb[0], (H - (lb[3] - lb[1])) // 2 - lb[1]
     rx, ry = W - M - rb[2], (H - (rb[3] - rb[1])) // 2 - rb[1]
     assert lb[2] + lx + GAP * K <= rb[0] + rx, "左の文字と右の図が近すぎる"
