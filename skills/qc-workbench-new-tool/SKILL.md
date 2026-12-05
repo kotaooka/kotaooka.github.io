@@ -15,6 +15,15 @@ description: QC Workbench（kotaooka.github.io/qc-workbench）に載せる Web �
 - **フッター**（4 章）：決まった 3 つの項目だけを置く。リポジトリへのリンクはフッターの「GitHub」で満たす。画面に版番号は出さない（app-dev-workflow の既定の「バージョン情報とリンク」より優先。版番号はリポジトリの版番号のファイルとリリースで管理する）。新しいリポジトリには `.github/FUNDING.yml` を置く
 - **配置**（5 章）：左上の `QC Workbench › ツール名`（3.1）、スマホ幅でも主な結果がスクロールせずに見えること、表示切替
 
+## リポジトリの形（選び直さない）
+
+- ルートの `index.html` と `js/` を、ビルドせずにそのまま GitHub Pages で公開する。アイコンは `icons/`、`sw.js`・`manifest.webmanifest`・`og.png` はルートに置く
+- 「解説」タブがあるツールは、原稿を `docs/explanation.md` に書き、`tools/build.py` で `index.html` に埋め込む
+- 例外：ページを 1 つのファイルにまとめる必要があるもの（Android アプリに同梱する 2 つのドリル、計算エンジンを Web Worker にも渡す `stackup-calc`）だけは、`src/` から `tools/build.py` で `docs/index.html` を作り、`docs/` を公開する
+- README のスクリーンショットは `docs/screenshots/`、開発メモは `docs/development.md`、画像やスクリーンショットを作るスクリプトは `tools/` に置く
+- 開発メモの見出しは「ファイル構成／更新して公開するとき／テスト／実装のメモ／ツールの使い方／コードの根拠（規格・資料）」の順にし、無い節は省く。箇条書きは常体、文章は「です・ます」で書く
+- README の構成は DESIGN.md の 3.7 に従う
+
 ## app-dev-workflow の手順の読み替え
 
 - **表現の強さ**：聞かない。既存のツール（例：`cpk-calc`）の画面を開いて、同じ程度の飾りと密度にそろえる。画面の目的は「操作する」（design.md の 11 章）
