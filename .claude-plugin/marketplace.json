@@ -1,0 +1,20 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "qc-workbench",
+  "description": "QC Workbench のツールを作る・直すためのスキル",
+  "owner": {
+    "name": "kotaooka",
+    "url": "https://github.com/kotaooka"
+  },
+  "plugins": [
+    {
+      "name": "qc-workbench-new-tool",
+      "description": "QC Workbench（kotaooka.github.io/qc-workbench）に載せる Web ツールを作る・直すときに使う。進め方は app-dev-workflow に従い、見た目・言葉づかい・README・リポジトリの形は QC Workbench の DESIGN.md にそろえ、作ったツールはポータルに載せる。",
+      "source": "./skill/qc-workbench-new-tool",
+      "category": "development",
+      "homepage": "https://kotaooka.github.io/qc-workbench/",
+      "repository": "https://github.com/kotaooka/qc-workbench",
+      "license": "MIT"
+    }
+  ]
+}

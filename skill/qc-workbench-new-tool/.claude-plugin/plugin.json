@@ -1,0 +1,14 @@
+{
+  "name": "qc-workbench-new-tool",
+  "description": "QC Workbench（kotaooka.github.io/qc-workbench）に載せる Web ツールを作る・直すときに使う。進め方は app-dev-workflow に従い、見た目・言葉づかい・README・リポジトリの形は QC Workbench の DESIGN.md にそろえ、作ったツールはポータルに載せる。",
+  "skills": [
+    "./"
+  ],
+  "author": {
+    "name": "kotaooka",
+    "url": "https://github.com/kotaooka"
+  },
+  "homepage": "https://kotaooka.github.io/qc-workbench/",
+  "repository": "https://github.com/kotaooka/qc-workbench",
+  "license": "MIT"
+}

@@ -19,8 +19,9 @@
 - `README.md` のツール表は、`index.html` の `tools` 配列から `tools/make_readme.py` が作る（main への push で `.github/workflows/readme.yml` が動く）。表は手で直さず、`index.html` を直す。
 
 ## qc-workbench-new-tool スキル
-- 元のファイルは `skill/qc-workbench-new-tool/`（SKILL.md と references/）。claude.ai に登録しているスキルはここから作る。登録済みのものを直接直さない。
-- 直したら `bash tools/build_skill.sh` で `dist/qc-workbench-new-tool.skill`（git の管理外）を作り、ユーザーに claude.ai のスキルの画面で差し替えてもらう。
+- 元のファイルは `skill/qc-workbench-new-tool/`（SKILL.md・references/・`.claude-plugin/plugin.json`）。このリポジトリのルートの `.claude-plugin/marketplace.json` がマーケットプレイスで、claude.ai はここから自動で同期する（main にマージすれば配られる）。`.skill` を作って手で上げることはしない。
+- `plugin.json` には `version` を書かない（コミットごとに新しい版として扱われる）。書くと、上げ忘れたときに更新が配られなくなる。
+- 直したら `claude plugin validate .` と `claude plugin validate skill/qc-workbench-new-tool` を通す。
 - 各ツールのリポジトリに、このスキルの中身（確認の手順・照合役）の写しを置かない。
 
 ## 見た目と言葉づかい
