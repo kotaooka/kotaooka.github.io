@@ -18,6 +18,11 @@
 ## 自動で作るもの
 - `README.md` のツール表は、`index.html` の `tools` 配列から `tools/make_readme.py` が作る（main への push で `.github/workflows/readme.yml` が動く）。表は手で直さず、`index.html` を直す。
 
+## qc-workbench-new-tool スキル
+- 元のファイルは `skill/qc-workbench-new-tool/`（SKILL.md と references/）。claude.ai に登録しているスキルはここから作る。登録済みのものを直接直さない。
+- 直したら `bash tools/build_skill.sh` で `dist/qc-workbench-new-tool.skill`（git の管理外）を作り、ユーザーに claude.ai のスキルの画面で差し替えてもらう。
+- 各ツールのリポジトリに、このスキルの中身（確認の手順・照合役）の写しを置かない。
+
 ## 見た目と言葉づかい
 - 色・字体・文言の規則は `DESIGN.md` にある。このサイトと各ツールの色や文言を変えるときは、先に `DESIGN.md` を読んで合わせる。
 - 規則そのものを変えるときは、`DESIGN.md` を直してから全ツールに反映する。
