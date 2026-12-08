@@ -4,7 +4,7 @@
     {
       "path": "qc-workbench/",
       "lastmod": "2026-12-08",
-      "en": false
+      "en": true
     },
     {
       "path": "cpk-calc/",
@@ -44,7 +44,7 @@
     {
       "path": "thermal-expansion-calc/",
       "lastmod": "2026-12-08",
-      "en": false
+      "en": true
     },
     {
       "path": "torque-calc/",
