@@ -1,0 +1,95 @@
+{
+  "base": "https://kotaooka.github.io/",
+  "pages": [
+    {
+      "path": "qc-workbench/",
+      "lastmod": "2026-12-08",
+      "en": false
+    },
+    {
+      "path": "cpk-calc/",
+      "lastmod": "2026-11-13",
+      "en": false
+    },
+    {
+      "path": "msa-calc/",
+      "lastmod": "2026-11-13",
+      "en": false
+    },
+    {
+      "path": "logit-calc/",
+      "lastmod": "2026-11-13",
+      "en": false
+    },
+    {
+      "path": "doe-calc/",
+      "lastmod": "2026-11-13",
+      "en": false
+    },
+    {
+      "path": "sampling-calc/",
+      "lastmod": "2026-11-13",
+      "en": false
+    },
+    {
+      "path": "stackup-calc/",
+      "lastmod": "2026-11-13",
+      "en": false
+    },
+    {
+      "path": "fit-calc/",
+      "lastmod": "2026-11-13",
+      "en": false
+    },
+    {
+      "path": "thermal-expansion-calc/",
+      "lastmod": "2026-12-08",
+      "en": false
+    },
+    {
+      "path": "torque-calc/",
+      "lastmod": "2026-11-13",
+      "en": false
+    },
+    {
+      "path": "gentol-calc/",
+      "lastmod": "2026-11-13",
+      "en": false
+    },
+    {
+      "path": "triangle-calc/",
+      "lastmod": "2026-11-13",
+      "en": false
+    },
+    {
+      "path": "clamp-calc/",
+      "lastmod": "2026-11-13",
+      "en": false
+    },
+    {
+      "path": "tape-warp-calc/",
+      "lastmod": "2026-12-06",
+      "en": false
+    },
+    {
+      "path": "deltae-calc/",
+      "lastmod": "2026-11-13",
+      "en": false
+    },
+    {
+      "path": "datum-dof/",
+      "lastmod": "2026-12-06",
+      "en": false
+    },
+    {
+      "path": "qc2-drill/",
+      "lastmod": "2026-11-13",
+      "en": false
+    },
+    {
+      "path": "gdt-drill/",
+      "lastmod": "2026-11-13",
+      "en": false
+    }
+  ]
+}
