@@ -2,87 +2,227 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://kotaooka.github.io/qc-workbench/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://kotaooka.github.io/qc-workbench/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kotaooka.github.io/qc-workbench/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kotaooka.github.io/qc-workbench/"/>
   </url>
   <url>
     <loc>https://kotaooka.github.io/qc-workbench/en/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://kotaooka.github.io/qc-workbench/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kotaooka.github.io/qc-workbench/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kotaooka.github.io/qc-workbench/"/>
   </url>
   <url>
     <loc>https://kotaooka.github.io/cpk-calc/</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://kotaooka.github.io/cpk-calc/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kotaooka.github.io/cpk-calc/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kotaooka.github.io/cpk-calc/"/>
+  </url>
+  <url>
+    <loc>https://kotaooka.github.io/cpk-calc/en/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://kotaooka.github.io/cpk-calc/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kotaooka.github.io/cpk-calc/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kotaooka.github.io/cpk-calc/"/>
   </url>
   <url>
     <loc>https://kotaooka.github.io/msa-calc/</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://kotaooka.github.io/msa-calc/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kotaooka.github.io/msa-calc/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kotaooka.github.io/msa-calc/"/>
+  </url>
+  <url>
+    <loc>https://kotaooka.github.io/msa-calc/en/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://kotaooka.github.io/msa-calc/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kotaooka.github.io/msa-calc/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kotaooka.github.io/msa-calc/"/>
   </url>
   <url>
     <loc>https://kotaooka.github.io/logit-calc/</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://kotaooka.github.io/logit-calc/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kotaooka.github.io/logit-calc/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kotaooka.github.io/logit-calc/"/>
+  </url>
+  <url>
+    <loc>https://kotaooka.github.io/logit-calc/en/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://kotaooka.github.io/logit-calc/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kotaooka.github.io/logit-calc/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kotaooka.github.io/logit-calc/"/>
   </url>
   <url>
     <loc>https://kotaooka.github.io/doe-calc/</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://kotaooka.github.io/doe-calc/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kotaooka.github.io/doe-calc/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kotaooka.github.io/doe-calc/"/>
+  </url>
+  <url>
+    <loc>https://kotaooka.github.io/doe-calc/en/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://kotaooka.github.io/doe-calc/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kotaooka.github.io/doe-calc/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kotaooka.github.io/doe-calc/"/>
   </url>
   <url>
     <loc>https://kotaooka.github.io/sampling-calc/</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://kotaooka.github.io/sampling-calc/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kotaooka.github.io/sampling-calc/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kotaooka.github.io/sampling-calc/"/>
+  </url>
+  <url>
+    <loc>https://kotaooka.github.io/sampling-calc/en/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://kotaooka.github.io/sampling-calc/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kotaooka.github.io/sampling-calc/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kotaooka.github.io/sampling-calc/"/>
   </url>
   <url>
     <loc>https://kotaooka.github.io/stackup-calc/</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://kotaooka.github.io/stackup-calc/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kotaooka.github.io/stackup-calc/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kotaooka.github.io/stackup-calc/"/>
+  </url>
+  <url>
+    <loc>https://kotaooka.github.io/stackup-calc/en/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://kotaooka.github.io/stackup-calc/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kotaooka.github.io/stackup-calc/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kotaooka.github.io/stackup-calc/"/>
   </url>
   <url>
     <loc>https://kotaooka.github.io/fit-calc/</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://kotaooka.github.io/fit-calc/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kotaooka.github.io/fit-calc/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kotaooka.github.io/fit-calc/"/>
+  </url>
+  <url>
+    <loc>https://kotaooka.github.io/fit-calc/en/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://kotaooka.github.io/fit-calc/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kotaooka.github.io/fit-calc/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kotaooka.github.io/fit-calc/"/>
   </url>
   <url>
     <loc>https://kotaooka.github.io/thermal-expansion-calc/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://kotaooka.github.io/thermal-expansion-calc/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kotaooka.github.io/thermal-expansion-calc/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kotaooka.github.io/thermal-expansion-calc/"/>
   </url>
   <url>
     <loc>https://kotaooka.github.io/thermal-expansion-calc/en/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://kotaooka.github.io/thermal-expansion-calc/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kotaooka.github.io/thermal-expansion-calc/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kotaooka.github.io/thermal-expansion-calc/"/>
   </url>
   <url>
     <loc>https://kotaooka.github.io/torque-calc/</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://kotaooka.github.io/torque-calc/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kotaooka.github.io/torque-calc/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kotaooka.github.io/torque-calc/"/>
+  </url>
+  <url>
+    <loc>https://kotaooka.github.io/torque-calc/en/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://kotaooka.github.io/torque-calc/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kotaooka.github.io/torque-calc/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kotaooka.github.io/torque-calc/"/>
   </url>
   <url>
     <loc>https://kotaooka.github.io/gentol-calc/</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://kotaooka.github.io/gentol-calc/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kotaooka.github.io/gentol-calc/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kotaooka.github.io/gentol-calc/"/>
+  </url>
+  <url>
+    <loc>https://kotaooka.github.io/gentol-calc/en/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://kotaooka.github.io/gentol-calc/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kotaooka.github.io/gentol-calc/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kotaooka.github.io/gentol-calc/"/>
   </url>
   <url>
     <loc>https://kotaooka.github.io/triangle-calc/</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://kotaooka.github.io/triangle-calc/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kotaooka.github.io/triangle-calc/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kotaooka.github.io/triangle-calc/"/>
+  </url>
+  <url>
+    <loc>https://kotaooka.github.io/triangle-calc/en/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://kotaooka.github.io/triangle-calc/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kotaooka.github.io/triangle-calc/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kotaooka.github.io/triangle-calc/"/>
   </url>
   <url>
     <loc>https://kotaooka.github.io/clamp-calc/</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://kotaooka.github.io/clamp-calc/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kotaooka.github.io/clamp-calc/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kotaooka.github.io/clamp-calc/"/>
+  </url>
+  <url>
+    <loc>https://kotaooka.github.io/clamp-calc/en/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://kotaooka.github.io/clamp-calc/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kotaooka.github.io/clamp-calc/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kotaooka.github.io/clamp-calc/"/>
   </url>
   <url>
     <loc>https://kotaooka.github.io/tape-warp-calc/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://kotaooka.github.io/tape-warp-calc/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kotaooka.github.io/tape-warp-calc/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kotaooka.github.io/tape-warp-calc/"/>
+  </url>
+  <url>
+    <loc>https://kotaooka.github.io/tape-warp-calc/en/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://kotaooka.github.io/tape-warp-calc/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kotaooka.github.io/tape-warp-calc/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kotaooka.github.io/tape-warp-calc/"/>
   </url>
   <url>
     <loc>https://kotaooka.github.io/deltae-calc/</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://kotaooka.github.io/deltae-calc/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kotaooka.github.io/deltae-calc/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kotaooka.github.io/deltae-calc/"/>
+  </url>
+  <url>
+    <loc>https://kotaooka.github.io/deltae-calc/en/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://kotaooka.github.io/deltae-calc/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kotaooka.github.io/deltae-calc/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kotaooka.github.io/deltae-calc/"/>
   </url>
   <url>
     <loc>https://kotaooka.github.io/datum-dof/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://kotaooka.github.io/datum-dof/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kotaooka.github.io/datum-dof/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kotaooka.github.io/datum-dof/"/>
+  </url>
+  <url>
+    <loc>https://kotaooka.github.io/datum-dof/en/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://kotaooka.github.io/datum-dof/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kotaooka.github.io/datum-dof/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kotaooka.github.io/datum-dof/"/>
   </url>
   <url>
     <loc>https://kotaooka.github.io/qc2-drill/</loc>
