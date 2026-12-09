@@ -3,83 +3,83 @@
   "pages": [
     {
       "path": "qc-workbench/",
-      "lastmod": "2026-12-08",
+      "lastmod": "2026-12-09",
       "en": true
     },
     {
       "path": "cpk-calc/",
-      "lastmod": "2026-11-13",
-      "en": false
+      "lastmod": "2026-12-09",
+      "en": true
     },
     {
       "path": "msa-calc/",
-      "lastmod": "2026-11-13",
-      "en": false
+      "lastmod": "2026-12-09",
+      "en": true
     },
     {
       "path": "logit-calc/",
-      "lastmod": "2026-11-13",
-      "en": false
+      "lastmod": "2026-12-09",
+      "en": true
     },
     {
       "path": "doe-calc/",
-      "lastmod": "2026-11-13",
-      "en": false
+      "lastmod": "2026-12-09",
+      "en": true
     },
     {
       "path": "sampling-calc/",
-      "lastmod": "2026-11-13",
-      "en": false
+      "lastmod": "2026-12-09",
+      "en": true
     },
     {
       "path": "stackup-calc/",
-      "lastmod": "2026-11-13",
-      "en": false
+      "lastmod": "2026-12-09",
+      "en": true
     },
     {
       "path": "fit-calc/",
-      "lastmod": "2026-11-13",
-      "en": false
+      "lastmod": "2026-12-09",
+      "en": true
     },
     {
       "path": "thermal-expansion-calc/",
-      "lastmod": "2026-12-08",
+      "lastmod": "2026-12-09",
       "en": true
     },
     {
       "path": "torque-calc/",
-      "lastmod": "2026-11-13",
-      "en": false
+      "lastmod": "2026-12-09",
+      "en": true
     },
     {
       "path": "gentol-calc/",
-      "lastmod": "2026-11-13",
-      "en": false
+      "lastmod": "2026-12-09",
+      "en": true
     },
     {
       "path": "triangle-calc/",
-      "lastmod": "2026-11-13",
-      "en": false
+      "lastmod": "2026-12-09",
+      "en": true
     },
     {
       "path": "clamp-calc/",
-      "lastmod": "2026-11-13",
-      "en": false
+      "lastmod": "2026-12-09",
+      "en": true
     },
     {
       "path": "tape-warp-calc/",
-      "lastmod": "2026-12-06",
-      "en": false
+      "lastmod": "2026-12-09",
+      "en": true
     },
     {
       "path": "deltae-calc/",
-      "lastmod": "2026-11-13",
-      "en": false
+      "lastmod": "2026-12-09",
+      "en": true
     },
     {
       "path": "datum-dof/",
-      "lastmod": "2026-12-06",
-      "en": false
+      "lastmod": "2026-12-09",
+      "en": true
     },
     {
       "path": "qc2-drill/",
